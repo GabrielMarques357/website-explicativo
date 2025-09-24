@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Node.js - Meu Site Explicativo</title>
+  <link rel="stylesheet" href="../visual/index.css">
+</head>
+<body>
+  <header>
+    <h1>Node.js</h1>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="./html.html">HTML</a></li>
+        <li><a href="./css.html">CSS</a></li>
+        <li><a href="./js.html">JavaScript</a></li>
+        <li><a href="./react.html">React</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>O que é Node.js?</h2>
+    <p>Node.js é um ambiente de execução JavaScript no lado do servidor. Permite criar aplicações backend com JavaScript.</p>
+
+    <h3>Exemplo de Servidor:</h3>
+    <pre><code>const http = require('http');
+
+http.createServer((req, res) => {
+  res.write('Olá do Node.js!');
+  res.end();
+}).listen(3000);</code></pre>
+
+    <h3>Dicas:</h3>
+    <ul>
+      <li>Instale Node.js em seu computador para rodar scripts JS fora do navegador.</li>
+      <li>Use o <code>npm</code> para instalar bibliotecas.</li>
+      <li>Crie servidores HTTP, APIs REST, manipule arquivos, bancos de dados, etc.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>Feito por Gabriel Marques &copy; 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
